@@ -1,0 +1,7 @@
+day,contrast,estimate_pp,ci95_low_pp,ci95_high_pp
+1,WT: psilocybin − saline,8.565804,-6.536544,23.668151
+1,KO: psilocybin − saline,-1.248489,-7.662968,5.165989
+1,WT treatment difference − KO treatment difference,9.814293,-5.588551,25.217137
+3,WT: psilocybin − saline,13.910585,-3.311649,31.132818
+3,KO: psilocybin − saline,-1.049522,-11.077938,8.978895
+3,WT treatment difference − KO treatment difference,14.960106,-3.651984,33.572196
